@@ -16,7 +16,7 @@ void main() {
       if (uri.path == 'non-existing-file') {
         return Future.value();
       }
-      return Future.value(uri);
+      return Future.syncValue(uri);
     };
     fsInstance = MemoryFileSystem.test();
   });
